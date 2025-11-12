@@ -1,0 +1,91 @@
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem 4rem 2rem;
+}
+
+.state-section {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.error-alert {
+  background: #fee2e2;
+  border: 2px solid #ef4444;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: #991b1b;
+}
+
+.error-icon {
+  font-size: 1.5rem;
+}
+
+.error-text {
+  flex: 1;
+  font-weight: 500;
+}
+
+.info-card {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  margin: 2rem 0;
+  border: 2px solid #e2e8f0;
+}
+
+.info-card h3 {
+  margin: 0 0 1rem 0;
+  color: #1e293b;
+  font-size: 1.5rem;
+}
+
+.info-card p {
+  margin: 0;
+  color: #64748b;
+  font-size: 1rem;
+}
+
+.info-card.success {
+  background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+  border-color: #10b981;
+}
+
+.info-card.success h3 {
+  color: #065f46;
+}
+
+.info-card.success p {
+  color: #047857;
+}
+
+.info-card.voting {
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+  border-color: #3b82f6;
+}
+
+.info-card.voting h3 {
+  color: #1e40af;
+}
+
+.info-card.voting p {
+  color: #1e3a8a;
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    padding: 0 1rem 2rem 1rem;
+  }
+}
